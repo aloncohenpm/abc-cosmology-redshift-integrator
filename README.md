@@ -1,14 +1,10 @@
 # Asynchronously Breathing Cosmos (ABC) Model — 1PN Redshift Integrator
 
-[![DOI](https://zenodo.org)](https://doi.org)
-[![License: MIT](https://shields.io)](LICENSE)
-[![Java](https://shields.io)](#quick-start)
-
 Official numerical reference implementation for the preprint:
 
 > **The Asynchronously Breathing Cosmos (ABC) Model: A Static, Anisotropic (Isothermal), Mass-Fluctuating Framework for the Universe**  
 > **Alon N. Cohen** (2026)  
-> Preprint DOI (All Versions): https://doi.org
+> Preprint DOI (All Versions): https://doi.org/10.5281/zenodo.25052414
 
 ---
 
@@ -65,6 +61,6 @@ If you use this code or reference the ABC Model in your work, please cite the Ze
   month        = dec,
   publisher    = {Zenodo},
   doi          = {10.5281/zenodo.25052414},
-  url          = {https://doi.org}
+  url          = {https://doi.org/10.5281/zenodo.25052414}
 }
 ```
